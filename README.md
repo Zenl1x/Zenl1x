@@ -77,7 +77,7 @@
       </p>
       <p>An interactive web platform featuring career guidance tests to help users identify their key strengths and find their ideal career path.</p>
       <p align="center">
-        <a href="https://github.com/Zenl1x/YOUR_WEBSITE_REPO"><b>📄 View Code</b></a>
+        <a href="https://github.com/Zenl1x/Proficeya"><b>📄 View Code</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
