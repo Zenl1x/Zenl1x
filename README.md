@@ -3,7 +3,6 @@
 </h1>
 
 <p align="center">
-  <b>Junior Software Engineer & CS Student</b><br>
   Passionate about scalability, performance, and clear design.
 </p>
 
